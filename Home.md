@@ -20,8 +20,31 @@ Não está contido no escopo do projeto:
 - Validação automatizada dos pagamentos recebidos; 
 - Controle de contas a pagar e a receber. 
 
-## Modelo C4
+## Diagramação
+### Modelo C4
 ![image](https://github.com/mateusadd/portfolio/assets/81190849/8eb3baa4-8fae-46fd-975f-f654753de196)
+
+#### Casos de Uso
+![image](https://github.com/mateusadd/portfolio/assets/81190849/0a1cce5c-6430-42fa-af57-feb922636f9f)
+
+### Sequência - Agendamento
+![image](https://github.com/mateusadd/portfolio/assets/81190849/8b1af1b8-73c4-401b-84d9-7775b7800556)
+
+### Sequência - Adicionar Pagamento
+![image](https://github.com/mateusadd/portfolio/assets/81190849/af905eb8-72fd-4c67-b969-dd6cd07d596a)
+
+### Sequência - Retirar Relatório
+![image](https://github.com/mateusadd/portfolio/assets/81190849/b5a2292e-afcf-48e5-a78e-f7da5f7c1063)
+
+### Classes
+![image](https://github.com/mateusadd/portfolio/assets/81190849/fa861ea9-61e3-406a-811c-f88547471230)
+
+### Modelo de Persistência
+![image](https://github.com/mateusadd/portfolio/assets/81190849/fbc08c4e-5d4d-460f-a33b-fb1b7765a48c)
+
+
+
+
 
 ## Requisitos do Projeto
 ### Requisitos Funcionais
