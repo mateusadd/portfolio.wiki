@@ -24,7 +24,7 @@ Não está contido no escopo do projeto:
 ![image](https://github.com/mateusadd/portfolio/assets/81190849/8eb3baa4-8fae-46fd-975f-f654753de196)
 
 ## Requisitos do Projeto
-# Requisitos Funcionais
+### Requisitos Funcionais
 1 - O usuário deve cadastrar novos clientes detalhando nome e telefone​  
 2 - Ao cadastrar um cliente, deve ser possível marcá-lo como funcionário​  
 3 - O usuário deve cadastrar os funcionários detalhando nome e telefone​  
@@ -40,7 +40,7 @@ Não está contido no escopo do projeto:
 13 - O sistema deve permitir que o usuário selecione um período e um método de pagamento específicos para gerar relatórios de pagamentos.​  
 14 - Os relatórios de pagamentos devem mostrar uma lista de transações correspondentes ao período e método selecionados.​  
 
-# Requisitos Não Funcionais
+### Requisitos Não Funcionais
 1 - A interface do sistema deve ser fácil de usar, tendo atualizações dinâmicas conforme as informações são alteradas, sendo intuitiva para o usuário​  
 2 - O sistema deve estar sempre disponível, para que agendamentos possam ser registrados a qualquer momento. Essencialmente durante o período de atendimento, para registrar os pagamentos.​  
 3 - Deve haver backup regular para proteger os dados contra perda ou corrupção.  
