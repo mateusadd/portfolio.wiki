@@ -19,3 +19,6 @@ Não está contido no escopo do projeto:
 - Controle do estoque de produtos disponíveis para venda aos clientes; 
 - Validação automatizada dos pagamentos recebidos; 
 - Controle de contas a pagar e a receber. 
+
+## Modelo C4
+![image](https://github.com/mateusadd/portfolio/assets/81190849/8eb3baa4-8fae-46fd-975f-f654753de196)
